@@ -103,12 +103,13 @@ h1{
 
 /* Modal Content */
 .modal-content {
-  background-color: #fefefe;
+  background-color: #DBF8FF;
   margin: auto;
   padding: 20px;
   border: 1px solid #888;
   width: 80%;
   min-height: 600px;
+  border-radius: 10px;
 }
 
 /* The Close Button */
