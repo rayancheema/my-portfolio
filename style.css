@@ -8,17 +8,18 @@ body {
     background-color: #DBF8FF;
     min-height: 100vh;
     font-family: monospace;
-    display: grid;
 }
 
 .box {
     text-align: center;
+    min-height: 500px;
+    justify-content: center;
+    padding-top: 200px ;
 }
 .hi{
     color: #8b90b0;
     font-size: 36px;
     margin-bottom: 10px;
-
 }
 #t{
     color: #0EBBE3;
@@ -51,4 +52,34 @@ h1{
 .pic{
     border-radius: 150px;
     height: 500px;
+}
+.d1{
+    text-align: center;
+    font-size: 25px;
+}
+#shjbutton{
+    padding: 1em 2em;
+    background-color: #0EBBE3;
+    border:none;
+    color: #464859;
+    border-radius: 1000px;
+    font-family: monospace;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#shjbutton::after{
+    content: '';
+    position: absolute;
+    height: 107%;
+    width: 103%;
+    border-radius: 1000px;
+    background-image: linear-gradient(to bottom right, rgb(14, 156, 245),rgb(254, 36, 254));
+    z-index: -1;
+}
+#shjbutton:hover{
+    z-index: 0;
+    box-shadow: 40px 0 100px #008cff, -40px 0 100px #e100ff;
+
 }
