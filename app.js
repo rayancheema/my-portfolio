@@ -1,5 +1,7 @@
 const t = document.getElementById("t");
-const w = ["Coder", "Designer", "Creator"];
+const w = ["Coder", "Designer", "Creator"
+  
+];
 let i = 0, j = 0, del = false;
 setInterval(() => {
   const s = w[i];
@@ -35,3 +37,28 @@ window.onclick = function (event) {
     modal.style.display = "none";
   }
 }
+
+
+const imageModal = document.getElementById("imageModal");
+const modalImage = document.getElementById("modalImage");
+const modalCaption = document.getElementById("modalCaption");
+const thumbnails = document.querySelectorAll(".gallery-thumbnail");
+const closeButton = document.querySelector(".close-modal");
+
+thumbnails.forEach((thumbnail) => {
+  thumbnail.addEventListener("click", () => {
+    imageModal.style.display = "block";
+    modalImage.src = thumbnail.src;
+    modalCaption.textContent = thumbnail.alt;
+  });
+});
+
+closeButton.addEventListener("click", () => {
+  imageModal.style.display = "none";
+});
+
+imageModal.addEventListener("click", (event) => {
+  if (event.target === imageModal) {
+    imageModal.style.display = "none";
+  }
+});

@@ -33,22 +33,19 @@
 
     </div>
     <p class="ptitle">Some of my photo collection!</p>
-    <div class="gdiv">
-        <div class="gallery">
-            <img src="assets/images/img1.JPG" alt="mosque">
-        </div>
-        <div class="gallery">
-            <img src="assets/images/img2.JPG" alt="mosque">
-        </div>
-
-        <div class="gallery">
-            <img src="assets/images/img3.JPG" alt="mosque">
-        </div>
+    <div class="gallery-row">
+        <img class="gallery-thumbnail" src="assets/images/img1.JPG" alt="A mosque">
+        <img class="gallery-thumbnail" src="assets/images/img2.JPG" alt="A rainy window">
+        <img class="gallery-thumbnail" src="assets/images/img3.JPG" alt="A BMW-M4 Competition">
+    </div>
+    
+    <!-- Modal container -->
+    <div id="imageModal" class="image-modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-image" id="modalImage">
+        <div id="modalCaption"></div>
     </div>
 
-    <div id=class="modalimg">
-
-    </div>
 
     <script src="app.js"></script>
 </body>
